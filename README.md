@@ -1,12 +1,20 @@
 # Blues Clues HRIS
 
-A team-built human resource information system for managing recruitment, onboarding, employee records, and timekeeping.
+**Academic Group Project** · January–May 2026
 
-**My role** · Backend developer, with frontend and database contributions
+Our team built an HR system for recruitment, onboarding, employee records, and timekeeping.
 
-## Following a feature through the application
+## My Role & Contributions
 
-I worked on the backend and checked how the database, API, and interface fit together. One issue I encountered was a missing button. Even when the backend supported an action, users still needed a way to trigger it. I helped correct the interface and worked on database fixes during integration.
+**Kerr Lawrence T. Atabelo · Full-Stack Developer, Backend Focus**
+
+I worked on login, onboarding, and offboarding. I connected NestJS services to Next.js screens and updated Supabase fields. During integration, I fixed a missing button that kept employees from using an existing backend action.
+
+## Staff portal sign-in
+
+![Staff portal sign-in](screenshots/hris.jpg)
+
+The staff portal sign-in screen is the entry point to the authentication flow I worked on.
 
 ## System components
 
